@@ -15,6 +15,6 @@ http://www.w3schools.com/html/html_intro.asp - справочник, приме�
 https://notepad-plus-plus.org/<br>
 http://www.sublimetext.com/<br>
 
-## Домашняя страница лабораторных работ по курсу ООПиП:
+## Домашняя страница лабораторных работ по курсу ИТ:
 http://paul.1gb.ru/stankin/inet-2017/
 
