@@ -5,7 +5,6 @@
 * Беспроводные сети масштаба города WMAN (Wireless Metropolitan Area Networks). Примеры технологий - WiMAX.
 * Беспроводные глобальные сети (WWAN — Wireless Wide Area Network). Примеры технологий — CSD, GPRS, EDGE, EV-DO, HSPA.
 !https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Wireless_pan_lan_man.png/300px-Wireless_pan_lan_man.png!
-!http://coolreferat.com/ref-2_574855312-19944.coolpic!
 <p><b>Классификация по применению:</b></p>
 * Корпоративные (ведомственные) беспроводные сети — создаваемые компаниями для собственных нужд.
 * Операторские беспроводные сети — создаваемые операторами связи для возмездного оказания услуг.
