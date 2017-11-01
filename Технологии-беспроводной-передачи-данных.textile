@@ -4,7 +4,7 @@
 * Беспроводные локальные сети WLAN (Wireless Local Area Networks). К этим сетям относятся сети стандарта Wi-Fi.
 * Беспроводные сети масштаба города WMAN (Wireless Metropolitan Area Networks). Примеры технологий - WiMAX.
 * Беспроводные глобальные сети (WWAN — Wireless Wide Area Network). Примеры технологий — CSD, GPRS, EDGE, EV-DO, HSPA.
-!http://ok-t.ru/helpiksorg/baza4/21527066953.files/image107.jpg!
+<summary>!http://ok-t.ru/helpiksorg/baza4/21527066953.files/image107.jpg!</summary>
 <p><b>Классификация по применению:</b></p>
 * Корпоративные (ведомственные) беспроводные сети — создаваемые компаниями для собственных нужд.
 * Операторские беспроводные сети — создаваемые операторами связи для возмездного оказания услуг.
